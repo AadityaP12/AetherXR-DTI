@@ -1,0 +1,146 @@
+.message {
+  display: flex;
+  margin-bottom: 16px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message-content {
+  max-width: 80%;
+}
+
+.message-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+  padding: 0 8px;
+}
+
+.message-sender {
+  font-weight: bold;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.bot .message-sender {
+  color: var(--primary-color);
+}
+
+.user .message-sender {
+  color: var(--secondary-color);
+}
+
+.message-time {
+  font-size: 12px;
+  color: var(--light-text);
+}
+
+.message-bubble {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  position: relative;
+  box-shadow: 0 1px 2px var(--shadow-color);
+}
+
+.bot .message-bubble {
+  background-color: var(--bubble-bot);
+  border-top-left-radius: 4px;
+  border-left: 3px solid var(--primary-color);
+}
+
+.user .message-bubble {
+  background-color: var(--bubble-user);
+  border-top-right-radius: 4px;
+  text-align: right;
+  border-right: 3px solid var(--secondary-color);
+}
+
+.message-bubble p {
+  margin: 0;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.crisis-indicator {
+  display: flex;
+  align-items: center;
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.indicator-label {
+  margin-left: 6px;
+  font-size: 12px;
+}
+
+/* File: components/TypingIndicator.css */
+.typing-indicator {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.typing-bubble {
+  background-color: var(--bubble-bot);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  box-shadow: 0 1px 2px var(--shadow-color);
+  border-top-left-radius: 4px;
+  border-left: 3px solid var(--primary-color);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+}
+
+.dots span {
+  height: 8px;
+  width: 8px;
+  margin: 0 2px;
+  background-color: var(--light-text);
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: dot-pulse 1.5s infinite ease-in-out;
+}
+
+.dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes dot-pulse {
+  0%, 60%, 100% { transform: scale(1); opacity: 0.6; }
+  30% { transform: scale(1.2); opacity: 1; }
+}
+
+.resource-tags {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.resource-tag {
+  background: rgba(106, 17, 203, 0.1);
+  color: var(--primary-color);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.resource-tag:hover {
+  background: rgba(106, 17, 203, 0.2);
+}

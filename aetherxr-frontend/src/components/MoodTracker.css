@@ -1,0 +1,229 @@
+/* MoodTracker.css - Updated comprehensive version */
+.mood-tracker, .mood-welcome, .mood-trend {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    background-color: white;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 12px var(--shadow-color);
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    font-family: 'Inter', var(--font-main);
+}
+
+.mood-welcome, .mood-trend {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.mood-welcome-content, .mood-trend-content {
+    max-width: 500px;
+    width: 100%;
+}
+
+.mood-welcome h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.mood-welcome p {
+    font-size: 1.1rem;
+    color: var(--light-text);
+    margin-bottom: 32px;
+}
+
+.mood-welcome-form h2 {
+    font-size: 1.4rem;
+    margin-bottom: 24px;
+    color: var(--text-color);
+}
+
+.mood-trend h2 {
+    font-size: 1.6rem;
+    margin-bottom: 24px;
+    color: var(--primary-color);
+}
+
+.mood-chart {
+    height: 300px;
+    margin: 20px 0;
+}
+
+.mood-insights {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: var(--background-color);
+    border-radius: var(--radius-md);
+}
+
+.insight-positive {
+    color: #2ed573;
+    font-weight: 500;
+}
+
+.insight-warning {
+    color: #ff4757;
+    font-weight: 500;
+}
+
+/* Mood options styles */
+.mood-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mood-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 70px;
+    padding: 12px 5px;
+    border-radius: var(--radius-md);
+    background-color: white;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.mood-option:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mood-option.selected {
+    border-color: var(--mood-color);
+    background-color: rgba(var(--mood-color-rgb, 200, 200, 200), 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mood-emoji {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.mood-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Form elements */
+.mood-note {
+    width: 100%;
+}
+
+.mood-note textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    resize: vertical;
+    font-family: 'Inter', var(--font-main);
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.mood-note textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(var(--primary-color-rgb, 106, 17, 203), 0.2);
+}
+
+.save-mood-btn {
+    padding: 12px 20px;
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    width: 100%;
+}
+
+.save-mood-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.save-mood-btn:not(:disabled):hover {
+    opacity: 0.9;
+}
+.mood-chart {
+  z-index: 1;
+  position: relative;
+}
+
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .mood-tracker, .mood-welcome, .mood-trend {
+        padding: 16px;
+    }
+    
+    .mood-options {
+        flex-wrap: wrap;
+    }
+    
+    .mood-option {
+        min-width: 60px;
+        padding: 10px;
+    }
+}
+/* Add these to your existing MoodTracker.css */
+.chart-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.mood-chart {
+  height: 300px;
+  margin-bottom: 10px;
+}
+
+.chart-legend {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--light-text);
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.no-data-message {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--light-text);
+  font-style: italic;
+}
+
+.trend-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.continue-button {
+  padding: 12px 30px;
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.continue-button:hover {
+  opacity: 0.9;
+}

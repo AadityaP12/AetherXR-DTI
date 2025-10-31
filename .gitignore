@@ -1,0 +1,34 @@
+# Ignore everything by default
+*
+
+# But include these specific files
+!cultural_adaptation.py
+!response_strategies.py
+!crisis_detection.py
+!app.py
+!slang_detection.py
+!sentiment_model.py
+
+# Include directories
+!aetherxr-frontend/
+
+
+# Include all files within these directories recursively
+!aetherxr-frontend/**
+
+
+# But exclude common unnecessary files even in included directories
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.DS_Store
+**/node_modules/
+**/.env
+**/.venv/
+**/venv/
+**/.idea/
+**/.vscode/
+
+# Keep .gitignore itself
+!.gitignore
